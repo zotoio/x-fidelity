@@ -2,6 +2,12 @@
 
 All notable changes to X-Fidelity will be documented in this file.
 
+## [5.12.3](https://github.com/zotoio/x-fidelity/compare/v5.12.2...v5.12.3) (2026-12-31)
+
+### Bug Fixes
+
+* **vscode:** resolve the macOS VS Code test binary path ([#282](https://github.com/zotoio/x-fidelity/issues/282)) ([14018b6](https://github.com/zotoio/x-fidelity/commit/14018b618b128ac5e574bf5f234628af41de9cb3))
+
 ## [5.12.2](https://github.com/zotoio/x-fidelity/compare/v5.12.1...v5.12.2) (2026-12-31)
 
 ### Bug Fixes
