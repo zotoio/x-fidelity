@@ -1,0 +1,2 @@
+import{g as s,r as f}from"./tree-sitter-C66Zd5U-.js";function c(r,n){for(var o=0;o<n.length;o++){const e=n[o];if(typeof e!="string"&&!Array.isArray(e)){for(const t in e)if(t!=="default"&&!(t in r)){const i=Object.getOwnPropertyDescriptor(e,t);i&&Object.defineProperty(r,t,i.get?i:{enumerable:!0,get:()=>e[t]})}}}return Object.freeze(Object.defineProperty(r,Symbol.toStringTag,{value:"Module"}))}var a=f();const p=s(a),g=c({__proto__:null,default:p},[a]);export{g as t};
+//# sourceMappingURL=tree-sitter-Cq2F7FWx.js.map

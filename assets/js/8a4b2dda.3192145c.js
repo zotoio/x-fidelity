@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkx_fidelity_website=self.webpackChunkx_fidelity_website||[]).push([[1183],{9045:e=>{e.exports=JSON.parse('{"metadata":{"permalink":"/x-fidelity/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":0,"blogDescription":"Blog","blogTitle":"Blog"}}')}}]);
