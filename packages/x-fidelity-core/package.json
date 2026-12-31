@@ -57,7 +57,7 @@
   },
   "dependencies": {
     "@babel/parser": "^7.28.4",
-    "@babel/types": "^7.28.4",
+    "@babel/types": "^8.1.8",
     "@types/body-parser": "^1.19.5",
     "@types/vscode": "^1.101.0",
     "@x-fidelity/types": "file:../x-fidelity-types",

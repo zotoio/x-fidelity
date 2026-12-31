@@ -48,7 +48,7 @@
   },
   "dependencies": {
     "@babel/parser": "^7.28.4",
-    "@babel/types": "^7.28.4",
+    "@babel/types": "^8.1.8",
     "@x-fidelity/core": "file:../x-fidelity-core",
     "@x-fidelity/types": "file:../x-fidelity-types",
     "@xmldom/xmldom": "^0.8.15",
