@@ -2824,10 +2824,10 @@
     supports-color "^9.4.0"
     yargs "^17.7.2"
 
-"@vscode/test-electron@^2.5.2":
-  version "2.5.2"
-  resolved "https://registry.npmjs.org/@vscode/test-electron/-/test-electron-2.5.2.tgz"
-  integrity sha512-8ukpxv4wYe0iWMRQU18jhzJOHkeGKbnw7xWRX3Zw1WJA4cEKbHcmmLPdPrPtL6rhDcrlCZN+xKRpv09n4gRHYg==
+"@vscode/test-electron@^3.1.0":
+  version "3.1.0"
+  resolved "https://registry.yarnpkg.com/@vscode/test-electron/-/test-electron-3.1.0.tgz#46b93d118dcd3b3c89caae296a13f9a7f5eb63c5"
+  integrity sha512-CRqv5u+YYoseuNVJ6Tyo4k0sF0mx4qnKMihRB0PjsUF8Dc0WKtCXo6CNL6nWWm5esfFQsQA/pejMj4ZbpJVLTw==
   dependencies:
     http-proxy-agent "^7.0.2"
     https-proxy-agent "^7.0.5"
@@ -2986,7 +2986,7 @@
     "@babel/types" "^7.28.4"
     "@types/body-parser" "^1.19.5"
     "@types/vscode" "^1.101.0"
-    "@x-fidelity/types" "file:../home/ubuntu/.cache/yarn/v6/npm-@x-fidelity-core-0.0.0-semantically-released-db136c19-17be-41b9-83be-9c08e4d64e93-1798686397896/node_modules/@x-fidelity/x-fidelity-types"
+    "@x-fidelity/types" "file:../home/ubuntu/.cache/yarn/v6/npm-@x-fidelity-core-0.0.0-semantically-released-9f7b81a9-b266-4ceb-b24f-b3776f1861df-1798688748420/node_modules/@x-fidelity/x-fidelity-types"
     "@yarnpkg/lockfile" "^1.1.0"
     axios "^1.23.0"
     body-parser "^1.20.9"
@@ -3019,8 +3019,8 @@
   dependencies:
     "@babel/parser" "^7.28.4"
     "@babel/types" "^7.28.4"
-    "@x-fidelity/core" "file:../home/ubuntu/.cache/yarn/v6/npm-@x-fidelity-plugins-0.0.0-semantically-released-2cc851c0-8b77-4d67-a046-dc96b7abffd7-1798686397893/node_modules/@x-fidelity/x-fidelity-core"
-    "@x-fidelity/types" "file:../home/ubuntu/.cache/yarn/v6/npm-@x-fidelity-plugins-0.0.0-semantically-released-2cc851c0-8b77-4d67-a046-dc96b7abffd7-1798686397893/node_modules/@x-fidelity/x-fidelity-types"
+    "@x-fidelity/core" "file:../home/ubuntu/.cache/yarn/v6/npm-@x-fidelity-plugins-0.0.0-semantically-released-56337d7a-b12a-437c-985b-f216b2e61edf-1798688748422/node_modules/@x-fidelity/x-fidelity-core"
+    "@x-fidelity/types" "file:../home/ubuntu/.cache/yarn/v6/npm-@x-fidelity-plugins-0.0.0-semantically-released-56337d7a-b12a-437c-985b-f216b2e61edf-1798688748422/node_modules/@x-fidelity/x-fidelity-types"
     "@xmldom/xmldom" "^0.8.15"
     "@yarnpkg/lockfile" "^1.1.0"
     axios "^1.23.0"
@@ -3042,9 +3042,9 @@
 "@x-fidelity/server@file:packages/x-fidelity-server":
   version "0.0.0-semantically-released"
   dependencies:
-    "@x-fidelity/core" "file:../home/ubuntu/.cache/yarn/v6/npm-@x-fidelity-server-0.0.0-semantically-released-11cb0c98-dcd6-4570-89ca-07579d5ab21d-1798686397895/node_modules/@x-fidelity/x-fidelity-core"
-    "@x-fidelity/plugins" "file:../home/ubuntu/.cache/yarn/v6/npm-@x-fidelity-server-0.0.0-semantically-released-11cb0c98-dcd6-4570-89ca-07579d5ab21d-1798686397895/node_modules/@x-fidelity/x-fidelity-plugins"
-    "@x-fidelity/types" "file:../home/ubuntu/.cache/yarn/v6/npm-@x-fidelity-server-0.0.0-semantically-released-11cb0c98-dcd6-4570-89ca-07579d5ab21d-1798686397895/node_modules/@x-fidelity/x-fidelity-types"
+    "@x-fidelity/core" "file:../home/ubuntu/.cache/yarn/v6/npm-@x-fidelity-server-0.0.0-semantically-released-13d85b78-037c-4c88-ba9d-3497a0a497c0-1798688748423/node_modules/@x-fidelity/x-fidelity-core"
+    "@x-fidelity/plugins" "file:../home/ubuntu/.cache/yarn/v6/npm-@x-fidelity-server-0.0.0-semantically-released-13d85b78-037c-4c88-ba9d-3497a0a497c0-1798688748423/node_modules/@x-fidelity/x-fidelity-plugins"
+    "@x-fidelity/types" "file:../home/ubuntu/.cache/yarn/v6/npm-@x-fidelity-server-0.0.0-semantically-released-13d85b78-037c-4c88-ba9d-3497a0a497c0-1798688748423/node_modules/@x-fidelity/x-fidelity-types"
     body-parser "^1.20.9"
     chokidar "^3.6.0"
     express "^4.21.2"
