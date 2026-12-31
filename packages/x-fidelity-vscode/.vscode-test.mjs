@@ -4,7 +4,12 @@ import * as fs from 'fs';
 
 // Cache directory configuration
 const CACHE_DIR = path.join(process.cwd(), '.vscode-test');
-const USER_DATA_DIR = path.join(process.cwd(), '.vscode-test-user-data');
+// macOS caps Unix-domain socket paths at 103 characters. The GitHub runner
+// workspace path makes the default `.vscode-test/user-data/*.sock` too long.
+const USER_DATA_DIR = process.platform === 'darwin'
+  ? path.join('/tmp', 'xfi-vscode-ud')
+  : path.join(process.cwd(), '.vscode-test-user-data');
+const USER_DATA_ARGS = [`--user-data-dir=${USER_DATA_DIR}`];
 
 // Ensure cache directories exist
 [CACHE_DIR, USER_DATA_DIR].forEach(dir => {
@@ -29,6 +34,7 @@ export default defineConfig([
     version: 'stable',
     workspaceFolder: '../x-fidelity-fixtures/node-fullstack',
     extensionDevelopmentPath: '.',
+    launchArgs: USER_DATA_ARGS,
     mocha: {
       ui: 'bdd',
       timeout: integrationTimeout,
@@ -44,6 +50,7 @@ export default defineConfig([
     version: 'stable',
     workspaceFolder: '../x-fidelity-fixtures/node-fullstack',
     extensionDevelopmentPath: '.',
+    launchArgs: USER_DATA_ARGS,
     mocha: {
       ui: 'bdd',
       timeout: coreTimeout,
