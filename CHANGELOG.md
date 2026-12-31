@@ -2,6 +2,12 @@
 
 All notable changes to X-Fidelity will be documented in this file.
 
+## [5.12.4](https://github.com/zotoio/x-fidelity/compare/v5.12.3...v5.12.4) (2026-12-31)
+
+### Bug Fixes
+
+* **deps:** patch remaining critical and high lockfile advisories ([#281](https://github.com/zotoio/x-fidelity/issues/281)) ([e154f29](https://github.com/zotoio/x-fidelity/commit/e154f293e87cf0c966aea90296244ad7b0ebcd2d))
+
 ## [5.12.3](https://github.com/zotoio/x-fidelity/compare/v5.12.2...v5.12.3) (2026-12-31)
 
 ### Bug Fixes
