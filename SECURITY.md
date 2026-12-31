@@ -189,7 +189,7 @@ To add allowed git commands:
 
 - [OWASP SSRF Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html)
 - [OWASP Command Injection Prevention](https://owasp.org/www-community/attacks/Command_Injection)
-- [Node.js Security Best Practices](https://nodejs.org/en/docs/guides/security/)
+- [Node.js Security Best Practices](https://nodejs.org/en/learn/getting-started/security-best-practices/)
 
 ## 🤝 Contributing Security Improvements
 
