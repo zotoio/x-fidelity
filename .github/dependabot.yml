@@ -9,6 +9,9 @@ updates:
     directory: "/" # Location of package manifests
     schedule:
       interval: "weekly"
+    exclude-paths:
+      # Intentionally outdated fixture manifests used to trigger framework rules.
+      - "packages/x-fidelity-fixtures/**"
     groups:
       # Specify a name for the group, which will be used in pull request titles
       # and branch names
