@@ -34,7 +34,7 @@
     "yarn": ">=1.22.0"
   },
   "devDependencies": {
-    "@types/express": "^4.17.21",
+    "@types/express": "^5.0.6",
     "@types/jest": "^30.0.0",
     "@types/multer": "^1.4.12",
     "@types/node": "^22.10.5",
@@ -57,7 +57,7 @@
     "@x-fidelity/plugins": "file:../x-fidelity-plugins",
     "body-parser": "^1.20.9",
     "chokidar": "^3.6.0",
-    "express": "^4.21.2",
+    "express": "^5.3.0",
     "express-rate-limit": "^7.5.0",
     "helmet": "^8.0.0",
     "kill-port": "^2.0.1",
